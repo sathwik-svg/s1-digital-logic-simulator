@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Interactive Digital Logic Simulator">
+    <title>S1 Digital Logic Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+    <div>
+        <h1>⚡ Digital Logic Simulator</h1>
+        <p>Interactive Engineering Logic Gate Laboratory</p>
+    </div>
+    <span class="badge">S1 • CSE</span>
+</header>
+
+<main class="container">
+
+    <section class="hero">
+        <h2>Explore Digital Logic</h2>
+        <p>
+            Test fundamental logic gates by changing binary inputs
+            and observing the output in real time.
+        </p>
+    </section>
+
+    <section class="simulator">
+
+        <div class="control-panel">
+
+            <h2>Logic Gate Simulator</h2>
+
+            <label for="gate">Select Logic Gate</label>
+
+            <select id="gate">
+                <option value="AND">AND</option>
+                <option value="OR">OR</option>
+                <option value="NOT">NOT</option>
+                <option value="NAND">NAND</option>
+                <option value="NOR">NOR</option>
+                <option value="XOR">XOR</option>
+                <option value="XNOR">XNOR</option>
+            </select>
+
+            <div class="inputs">
+
+                <div class="input-box">
+                    <span>Input A</span>
+                    <button id="inputA" onclick="toggleInput('A')">0</button>
+                </div>
+
+                <div class="input-box" id="inputBContainer">
+                    <span>Input B</span>
+                    <button id="inputB" onclick="toggleInput('B')">0</button>
+                </div>
+
+            </div>
+
+            <div class="circuit">
+
+                <div class="wire">
+                    <span id="wireA">A = 0</span>
+                </div>
+
+                <div class="gate-display">
+                    <div class="gate-symbol" id="gateSymbol">AND</div>
+                </div>
+
+                <div class="wire">
+                    <span id="wireOutput">OUTPUT</span>
+                </div>
+
+            </div>
+
+            <div class="output-box">
+                <span>Output</span>
+                <strong id="output">0</strong>
+            </div>
+
+            <p class="description" id="description">
+                AND gate produces 1 only when both inputs are 1.
+            </p>
+
+        </div>
+
+    </section>
+
+    <section class="truth-section">
+
+        <h2>Truth Table</h2>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr id="tableHeader">
+                        <th>A</th>
+                        <th>B</th>
+                        <th>Output</th>
+                    </tr>
+                </thead>
+
+                <tbody id="truthTable"></tbody>
+            </table>
+        </div>
+
+    </section>
+
+    <section class="info">
+
+        <div class="info-card">
+            <h3>AND</h3>
+            <p>Output is 1 when both inputs are 1.</p>
+        </div>
+
+        <div class="info-card">
+            <h3>OR</h3>
+            <p>Output is 1 when at least one input is 1.</p>
+        </div>
+
+        <div class="info-card">
+            <h3>NOT</h3>
+            <p>Inverts the input signal.</p>
+        </div>
+
+        <div class="info-card">
+            <h3>XOR</h3>
+            <p>Output is 1 when the inputs are different.</p>
+        </div>
+
+        <div class="info-card">
+            <h3>NAND</h3>
+            <p>Inverted AND operation.</p>
+        </div>
+
+        <div class="info-card">
+            <h3>NOR</h3>
+            <p>Inverted OR operation.</p>
+        </div>
+
+        <div class="info-card">
+            <h3>XNOR</h3>
+            <p>Output is 1 when the inputs are equal.</p>
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>S1 Digital Logic Simulator • Engineering Project</p>
+    <p>Built with HTML, CSS & JavaScript</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
